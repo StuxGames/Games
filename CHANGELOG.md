@@ -5,6 +5,13 @@ All notable changes to Stux.Games Games are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/).
 
+## v26.12.11-4
+
+### Changed
+
+- The README says games.stux.games now opens the Stux.Games Arcade, and its Purrxel Parade row links to the game's
+  new address, parade.purrxel.net. The repository's description and homepage on GitHub say the same
+
 ## v26.12.11-3
 
 ### Changed

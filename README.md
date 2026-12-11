@@ -6,7 +6,7 @@
 
 ### *Every Stux.Games game, in one lobby.*
 
-> **games.stux.games has moved into [stux.games](https://stux.games)** (repo StuxGames/Website, private).
+> **games.stux.games has moved**: its home page opens the [Stux.Games Arcade](https://arcade.stux.games), and everything else is on [stux.games](https://stux.games) (repo StuxGames/Website, private).
 > Since v26.12.11-2 every page here redirects to the same page on stux.games (since v26.12.11-3 the home page goes
 > to the arcade at arcade.stux.games, `/legal/...` to the same legal page, `/changelog(s)` to `/changelog`, and any other address to the same
 > path there). The games list now lives in the website's `includes/games.php`. The rest of this README describes the
@@ -36,7 +36,7 @@ PRESS START, and cartridge-notched cards.
 |---|---|---|---|
 | Stux.Games | The studio itself: games and the open-source tools behind them | [stux.games](https://stux.games) | private |
 | Stux.Games Status | Live status and uptime history of Stux.Games and its sites | [status.stux.games](https://status.stux.games) | [StuxGames/Status](https://github.com/StuxGames/Status) |
-| Purrxel Parade | A cosy snake-cat puzzle game: feed the cats, clear the pixel art. Free in your browser | [purrxel-parade.stux.games](https://purrxel-parade.stux.games) | private |
+| Purrxel Parade | A cosy snake-cat puzzle game: feed the cats, clear the pixel art. Free in your browser | [parade.purrxel.net](https://parade.purrxel.net) | private |
 | Purruddle | A cosy puzzle game about a cat that's a liquid (Coming soon) | [gamepage.stux.games](https://gamepage.stux.games) | private |
 | Flappie Race | Multiplayer flappy-style racing game, built in Godot (Coming soon) | [gamepage.stux.games](https://gamepage.stux.games) | [StuxGames/FlappieRace](https://github.com/StuxGames/FlappieRace) |
 | MultiPong | Pong rebuilt for playing other people online (Coming soon) | [gamepage.stux.games](https://gamepage.stux.games) | [StuxGames/MultiPong](https://github.com/StuxGames/MultiPong) |
