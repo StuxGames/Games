@@ -5,6 +5,16 @@ All notable changes to Stux.Games Games are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/).
 
+## v26.12.11-2
+
+### Changed
+
+- **games.stux.games now redirects to [stux.games](https://stux.games)**, which has taken over the games list. Every
+  page redirects to the same page there (a meta refresh, plus a script that keeps any `#section`): the home page to
+  stux.games, the legal pages and the sitemap to theirs, and both changelog pages to `/changelog`. The 404 page sends
+  any other address to the same path on stux.games. `robots.txt` points to stux.games' sitemap, and `sitemap.xml` is
+  empty
+
 ## v26.12.11-1
 
 ### Added
