@@ -43,7 +43,7 @@ PRESS START, and cartridge-notched cards.
 | Stux.Games Gamepage | The placeholder page a game shows until its own page is built (Template) | [gamepage.stux.games](https://gamepage.stux.games) | [StuxGames/gamepage](https://github.com/StuxGames/gamepage) |
 | GameServerList | Game server list API for in-game server browsers (Rust, Axum) | - | [StuxGames/GameServerList](https://github.com/StuxGames/GameServerList) |
 | GameServerManager | Game server manager API, one Docker container per server (Python, FastAPI) | - | [StuxGames/GameServerManager](https://github.com/StuxGames/GameServerManager) |
-| FlappieRaceBackend | Flappie Race's server list, server manager, Watchtower and Nginx proxy, via Docker Compose | - | [StuxGames/FlappieRaceBackend](https://github.com/StuxGames/FlappieRaceBackend) |
+| FlappieRaceBackend | Flappie Race's server list, server manager, Watchtower and Nginx proxy, via Docker Compose | - | private |
 
 This table (and the matching cards on the site) is the source of truth for what's listed. Update
 both together when a game or tool is added, retired or renamed. Each card shows one badge above its
