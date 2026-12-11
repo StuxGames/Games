@@ -6,6 +6,12 @@
 
 ### *Every Stux.Games game, in one lobby.*
 
+> **games.stux.games has moved into [stux.games](https://stux.games)** (repo StuxGames/Website, private).
+> Since v26.12.11-2 every page here redirects to the same page on stux.games (the home page to
+> stux.games, `/legal/...` to the same legal page, `/changelog(s)` to `/changelog`, and any other address to the same
+> path there). The games list now lives in the website's `includes/games.php`. The rest of this README describes the
+> site as it was.
+
 [Stux.Games Games](https://games.stux.games) is a small, static, no-build-step website that
 lists every Stux.Games game and the open-source server tools behind them, and links out to each
 one's repository and page. It's built the same way as the other Stux.Group listing sites, in
