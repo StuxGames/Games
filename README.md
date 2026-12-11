@@ -38,8 +38,8 @@ PRESS START, and cartridge-notched cards.
 | Stux.Games Status | Live status and uptime history of Stux.Games and its sites | [status.stux.games](https://status.stux.games) | [StuxGames/Status](https://github.com/StuxGames/Status) |
 | Purrxel Parade | A cosy snake-cat puzzle game: feed the cats, clear the pixel art. Free in your browser | [parade.purrxel.net](https://parade.purrxel.net) | private |
 | Purruddle | A cosy puzzle game about a cat that's a liquid (Coming soon) | [gamepage.stux.games](https://gamepage.stux.games) | private |
-| Flappie Race | Multiplayer flappy-style racing game, built in Godot (Coming soon) | [gamepage.stux.games](https://gamepage.stux.games) | [StuxGames/FlappieRace-v1](https://github.com/StuxGames/FlappieRace-v1) |
-| MultiPong | A fast paddle-and-ball game for up to four players, in the browser (Coming soon) | [gamepage.stux.games](https://gamepage.stux.games) | [StuxGames/MultiPong](https://github.com/StuxGames/MultiPong) |
+| Flappie Race | Multiplayer flappy-style racing game, built in Godot (Coming soon) | [gamepage.stux.games](https://gamepage.stux.games) | private |
+| MultiPong | A fast paddle-and-ball game for up to four players, in the browser (Coming soon) | [gamepage.stux.games](https://gamepage.stux.games) | private |
 | Stux.Games Gamepage | The placeholder page a game shows until its own page is built (Template) | [gamepage.stux.games](https://gamepage.stux.games) | [StuxGames/gamepage](https://github.com/StuxGames/gamepage) |
 | GameServerList | Game server list API for in-game server browsers (Rust, Axum) | - | [StuxGames/GameServerList](https://github.com/StuxGames/GameServerList) |
 | GameServerManager | Game server manager API, one Docker container per server (Python, FastAPI) | - | [StuxGames/GameServerManager](https://github.com/StuxGames/GameServerManager) |
