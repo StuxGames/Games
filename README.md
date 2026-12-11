@@ -7,8 +7,8 @@
 ### *Every Stux.Games game, in one lobby.*
 
 > **games.stux.games has moved into [stux.games](https://stux.games)** (repo StuxGames/Website, private).
-> Since v26.12.11-2 every page here redirects to the same page on stux.games (the home page to
-> stux.games, `/legal/...` to the same legal page, `/changelog(s)` to `/changelog`, and any other address to the same
+> Since v26.12.11-2 every page here redirects to the same page on stux.games (since v26.12.11-3 the home page goes
+> to the arcade at arcade.stux.games, `/legal/...` to the same legal page, `/changelog(s)` to `/changelog`, and any other address to the same
 > path there). The games list now lives in the website's `includes/games.php`. The rest of this README describes the
 > site as it was.
 
