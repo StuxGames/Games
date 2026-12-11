@@ -5,6 +5,13 @@ All notable changes to Stux.Games Games are documented here.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Date Versioning](https://datevers.ing) since v26.10.23 (`YY.MM.DD`, the UTC release date, with `-1`, `-2`… for later releases the same day); earlier releases used [Semantic Versioning](https://semver.org/).
 
+## v26.12.11-3
+
+### Changed
+
+- **games.stux.games now opens the Stux.Games Arcade** (arcade.stux.games), the arcade cabinet that replaces it, instead
+  of the stux.games home page. Its legal pages, sitemap and changelog pages still go to their pages on stux.games
+
 ## v26.12.11-2
 
 ### Changed
