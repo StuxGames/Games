@@ -1,4 +1,5 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://games.stux.games/sitemap.xml
+# games.stux.games now redirects to stux.games
+Sitemap: https://stux.games/sitemap.xml
